@@ -1,0 +1,187 @@
+country_name,country_code,country_iso3,incidence_method_code,mortality_method_code,globocan_edition,source
+Afghanistan,4,AFG,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Albania,8,ALB,2a,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Algeria,12,DZA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Angola,24,AGO,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Azerbaijan,31,AZE,3c,2a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Argentina,32,ARG,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Australia,36,AUS,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Austria,40,AUT,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bahamas,44,BHS,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bahrain,48,BHR,1,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bangladesh,50,BGD,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Armenia,51,ARM,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Barbados,52,BRB,2a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Belgium,56,BEL,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bhutan,64,BTN,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bolivia (Plurinational State of),68,BOL,3c,4,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bosnia Herzegovina,70,BIH,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Botswana,72,BWA,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Brazil,76,BRA,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Belize,84,BLZ,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Solomon Islands,90,SLB,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Brunei Darussalam,96,BRN,1,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Bulgaria,100,BGR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Myanmar,104,MMR,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Burundi,108,BDI,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Belarus,112,BLR,1,2a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Cambodia,116,KHM,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Cameroon,120,CMR,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Canada,124,CAN,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Cape Verde,132,CPV,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Central African Republic,140,CAF,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Sri Lanka,144,LKA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Chad,148,TCD,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Chile,152,CHL,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+China,156,CHN,2b,2b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Colombia,170,COL,2b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Comoros,174,COM,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Congo, Republic of",178,COG,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Congo, Democratic Republic of",180,COD,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Costa Rica,188,CRI,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Croatia,191,HRV,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Cuba,192,CUB,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Cyprus,196,CYP,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Czechia,203,CZE,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Benin,204,BEN,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Denmark,208,DNK,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Dominican Republic,214,DOM,3c,4,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Ecuador,218,ECU,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+El Salvador,222,SLV,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Equatorial Guinea,226,GNQ,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Ethiopia,231,ETH,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Eritrea,232,ERI,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Estonia,233,EST,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Fiji,242,FJI,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Finland,246,FIN,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+France (metropolitan),250,FRA,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+French Guyana,254,GUF,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+French Polynesia,258,PYF,1,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Djibouti,262,DJI,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Gabon,266,GAB,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Georgia,268,GEO,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+The Republic of the Gambia,270,GMB,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Gaza Strip and West Bank,275,PSE,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Germany,276,DEU,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Ghana,288,GHA,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Greece,300,GRC,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"France, Guadeloupe",312,GLP,1,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Guam,316,GUM,5,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Guatemala,320,GTM,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Guinea,324,GIN,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Guyana,328,GUY,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Haiti,332,HTI,3c,4,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Honduras,340,HND,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Hungary,348,HUN,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Iceland,352,ISL,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+India,356,IND,2b,3a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Indonesia,360,IDN,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Iran, Islamic Republic of",364,IRN,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Iraq,368,IRQ,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Ireland,372,IRL,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Israel,376,ISR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Italy,380,ITA,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Côte d'Ivoire,384,CIV,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Jamaica,388,JAM,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Japan,392,JPN,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Kazakhstan,398,KAZ,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Jordan,400,JOR,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Kenya,404,KEN,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Korea, Democratic People's Republic of",408,PRK,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Korea, Republic of",410,KOR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Kuwait,414,KWT,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Kyrgyzstan,417,KGZ,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Lao People's Democratic Republic,418,LAO,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Lebanon,422,LBN,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Lesotho,426,LSO,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Latvia,428,LVA,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Liberia,430,LBR,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Libya,434,LBY,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Lithuania,440,LTU,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Luxembourg,442,LUX,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Madagascar,450,MDG,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Malawi,454,MWI,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Malaysia,458,MYS,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Maldives,462,MDV,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mali,466,MLI,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Malta,470,MLT,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"France, Martinique",474,MTQ,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mauritania,478,MRT,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mauritius,480,MUS,2a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mexico,484,MEX,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mongolia,496,MNG,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Republic of Moldova,498,MDA,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Montenegro,499,MNE,3b,2a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Morocco,504,MAR,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Mozambique,508,MOZ,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Oman,512,OMN,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Namibia,516,NAM,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Nepal,524,NPL,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+The Netherlands,528,NLD,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Curaçao,531,CUW,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+New Caledonia,540,NCL,1,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Vanuatu,548,VUT,5,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+New Zealand,554,NZL,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Nicaragua,558,NIC,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Niger,562,NER,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Nigeria,566,NGA,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Norway,578,NOR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Pakistan,586,PAK,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Panama,591,PAN,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Papua New Guinea,598,PNG,3c,4,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Paraguay,600,PRY,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Peru,604,PER,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Philippines,608,PHL,2b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Poland,616,POL,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Portugal,620,PRT,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Guinea-Bissau,624,GNB,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Timor-Leste,626,TLS,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Puerto Rico,630,PRI,1,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Qatar,634,QAT,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"France, La Réunion",638,REU,2a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Romania,642,ROU,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Russian Federation,643,RUS,2b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Rwanda,646,RWA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Saint Lucia,662,LCA,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Sao Tome and Principe,678,STP,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Saudi Arabia,682,SAU,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Senegal,686,SEN,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Serbia,688,SRB,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Sierra Leone,694,SLE,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Singapore,702,SGP,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Slovakia,703,SVK,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Viet Nam,704,VNM,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Slovenia,705,SVN,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Somalia,706,SOM,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+South Africa,710,ZAF,4,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Zimbabwe,716,ZWE,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Spain,724,ESP,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+South Sudan,728,SSD,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Sudan,729,SDN,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Suriname,740,SUR,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Eswatini,748,SWZ,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Sweden,752,SWE,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Switzerland,756,CHE,3a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Syrian Arab Republic,760,SYR,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Tajikistan,762,TJK,3c,2a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Thailand,764,THA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Togo,768,TGO,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Trinidad and Tobago,780,TTO,2a,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+United Arab Emirates,784,ARE,2a,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Tunisia,788,TUN,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Türkiye,792,TUR,2b,3a,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Turkmenistan,795,TKM,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Uganda,800,UGA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Ukraine,804,UKR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+North Macedonia,807,MKD,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Egypt,818,EGY,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+United Kingdom,826,GBR,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+"Tanzania, United Republic of",834,TZA,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+United States of America,840,USA,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Burkina Faso,854,BFA,4,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Uruguay,858,URY,1,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Uzbekistan,860,UZB,3c,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Venezuela,862,VEN,3b,1,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Samoa,882,WSM,5,3b,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Yemen,887,YEM,5,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/
+Zambia,894,ZMB,2b,3c,2024,GCO API: gco-api.iarc.fr/api/globocan/v3/2024/meta/populations/all/

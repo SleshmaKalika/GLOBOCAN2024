@@ -1,0 +1,42 @@
+cancer_code,label,short_label,ICD,gender
+1,"Lip, oral cavity","Lip, oral cavity",C00-06,0
+2,Salivary glands,Salivary glands,C07-08,0
+3,Oropharynx,Oropharynx,C09-10,0
+4,Nasopharynx,Nasopharynx,C11,0
+5,Hypopharynx,Hypopharynx,C12-13,0
+6,Oesophagus,Oesophagus,C15,0
+7,Stomach,Stomach,C16,0
+8,Colon,Colon,C18,0
+9,Rectum,Rectum,C19-20,0
+10,Anus,Anus,C21,0
+11,Liver and intrahepatic bile ducts,Liver,C22,0
+12,Gallbladder,Gallbladder,C23,0
+13,Pancreas,Pancreas,C25,0
+14,Larynx,Larynx,C32,0
+15,"Trachea, bronchus and lung",Lung,C33-34,0
+16,Melanoma of skin,Melanoma of skin,C43,0
+17,Non-melanoma skin cancer,NMSC,C44,0
+18,Mesothelioma,Mesothelioma,C45,0
+19,Kaposi sarcoma,Kaposi sarcoma,C46,0
+20,Breast,Breast,C50,2
+21,Vulva,Vulva,C51,2
+22,Vagina,Vagina,C52,2
+23,Cervix uteri,Cervix uteri,C53,2
+24,Corpus uteri,Corpus uteri,C54,2
+25,Ovary,Ovary,C56,2
+26,Penis,Penis,C60,1
+27,Prostate,Prostate,C61,1
+28,Testis,Testis,C62,1
+29,Kidney,Kidney,C64,0
+30,Bladder,Bladder,C67,0
+31,"Brain, central nervous system","Brain, CNS",C70-72,0
+32,Thyroid,Thyroid,C73,0
+33,Hodgkin lymphoma,Hodgkin lymphoma,C81,0
+34,Non-Hodgkin lymphoma,NHL,C82-86+C88,0
+35,Multiple myeloma,Multiple myeloma,C90,0
+36,Leukaemia,Leukaemia,C91-95,0
+37,Other specified cancers,Oth. specified,OTH,0
+38,Unspecified sites,Unspecified,C76-80+C96-97,0
+39,All cancers,All cancers,C00-97,0
+40,All cancers excl. non-melanoma skin cancer,All cancers excl. C44,C00-97/C44,0
+41,Colorectum,Colorectum,C18-C21,0
