@@ -7,7 +7,7 @@ Code for "Observed Versus Modeled Data in GLOBOCAN 2024: Variation Across Cancer
 
 Public data from the Global Cancer Observatory (GCO, https://gco.iarc.who.int/today/). HDI values from the UNDP Human Development Report 2023-2024.
 
-`code/python/00_download_data.py` downloads the four files below into `data/raw/`:
+`data/raw/` consists of four files:
 
 | File | Contents |
 |---|---|
@@ -20,7 +20,6 @@ Public data from the Global Cancer Observatory (GCO, https://gco.iarc.who.int/to
 
 | Script | What it does | Paper |
 |---|---|---|
-| `00_download_data.py` | Downloads the raw files from the GCO API | Data sources |
 | `01_clean_and_merge.py` | Merges incidence, mortality, method codes and HDI. Assigns the administering country's HDI to 9 territories and computes MIR = ASMR / ASIR | Data sources |
 | `02_incidence_composition.py` | Share of global cases by incidence method for each site | Table 3, Figure 1A |
 | `03_mortality_composition.py` | Country counts by method; incidence observed, mortality observed and independent-MIR fractions by site; overall case share in independent-MIR countries | Tables 1 to 3 |
