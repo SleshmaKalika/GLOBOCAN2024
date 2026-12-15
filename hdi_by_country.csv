@@ -1,0 +1,187 @@
+country_name,country_code,country_iso3,hdi_value,hdi_tier
+Afghanistan,4,AFG,0.462,Low
+Albania,8,ALB,0.789,High
+Algeria,12,DZA,0.745,High
+Angola,24,AGO,0.591,Medium
+Azerbaijan,31,AZE,0.76,High
+Argentina,32,ARG,0.849,Very High
+Australia,36,AUS,0.946,Very High
+Austria,40,AUT,0.926,Very High
+Bahamas,44,BHS,0.82,Very High
+Bahrain,48,BHR,0.888,Very High
+Bangladesh,50,BGD,0.67,Medium
+Armenia,51,ARM,0.786,High
+Barbados,52,BRB,0.809,Very High
+Belgium,56,BEL,0.942,Very High
+Bhutan,64,BTN,0.681,Medium
+Bolivia (Plurinational State of),68,BOL,0.698,Medium
+Bosnia Herzegovina,70,BIH,0.779,High
+Botswana,72,BWA,0.708,High
+Brazil,76,BRA,0.76,High
+Belize,84,BLZ,0.7,High
+Solomon Islands,90,SLB,0.562,Medium
+Brunei Darussalam,96,BRN,0.823,Very High
+Bulgaria,100,BGR,0.799,High
+Myanmar,104,MMR,0.608,Medium
+Burundi,108,BDI,0.42,Low
+Belarus,112,BLR,0.801,Very High
+Cambodia,116,KHM,0.6,Medium
+Cameroon,120,CMR,0.587,Medium
+Canada,124,CAN,0.935,Very High
+Cape Verde,132,CPV,0.661,Medium
+Central African Republic,140,CAF,0.387,Low
+Sri Lanka,144,LKA,0.78,High
+Chad,148,TCD,0.394,Low
+Chile,152,CHL,0.86,Very High
+China,156,CHN,0.788,High
+Colombia,170,COL,0.758,High
+Comoros,174,COM,0.586,Medium
+"Congo, Republic of",178,COG,0.593,Medium
+"Congo, Democratic Republic of",180,COD,0.481,Low
+Costa Rica,188,CRI,0.806,Very High
+Croatia,191,HRV,0.878,Very High
+Cuba,192,CUB,0.764,High
+Cyprus,196,CYP,0.907,Very High
+Czechia,203,CZE,0.895,Very High
+Benin,204,BEN,0.504,Low
+Denmark,208,DNK,0.952,Very High
+Dominican Republic,214,DOM,0.766,High
+Ecuador,218,ECU,0.765,High
+El Salvador,222,SLV,0.674,Medium
+Equatorial Guinea,226,GNQ,0.65,Medium
+Ethiopia,231,ETH,0.492,Low
+Eritrea,232,ERI,0.493,Low
+Estonia,233,EST,0.899,Very High
+Fiji,242,FJI,0.729,High
+Finland,246,FIN,0.942,Very High
+France (metropolitan),250,FRA,0.91,Very High
+French Guyana,254,GUF,,
+French Polynesia,258,PYF,,
+Djibouti,262,DJI,0.515,Low
+Gabon,266,GAB,0.693,Medium
+Georgia,268,GEO,0.814,Very High
+The Republic of the Gambia,270,GMB,0.495,Low
+Gaza Strip and West Bank,275,PSE,0.716,High
+Germany,276,DEU,0.95,Very High
+Ghana,288,GHA,0.602,Medium
+Greece,300,GRC,0.893,Very High
+"France, Guadeloupe",312,GLP,,
+Guam,316,GUM,,
+Guatemala,320,GTM,0.629,Medium
+Guinea,324,GIN,0.471,Low
+Guyana,328,GUY,0.742,High
+Haiti,332,HTI,0.552,Medium
+Honduras,340,HND,0.624,Medium
+Hungary,348,HUN,0.851,Very High
+Iceland,352,ISL,0.959,Very High
+India,356,IND,0.644,Medium
+Indonesia,360,IDN,0.713,High
+"Iran, Islamic Republic of",364,IRN,0.78,High
+Iraq,368,IRQ,0.673,Medium
+Ireland,372,IRL,0.95,Very High
+Israel,376,ISR,0.915,Very High
+Italy,380,ITA,0.906,Very High
+Côte d'Ivoire,384,CIV,0.534,Low
+Jamaica,388,JAM,0.706,High
+Japan,392,JPN,0.92,Very High
+Kazakhstan,398,KAZ,0.802,Very High
+Jordan,400,JOR,0.736,High
+Kenya,404,KEN,0.601,Medium
+"Korea, Democratic People's Republic of",408,PRK,,
+"Korea, Republic of",410,KOR,0.929,Very High
+Kuwait,414,KWT,0.847,Very High
+Kyrgyzstan,417,KGZ,0.701,High
+Lao People's Democratic Republic,418,LAO,0.62,Medium
+Lebanon,422,LBN,0.723,High
+Lesotho,426,LSO,0.521,Low
+Latvia,428,LVA,0.879,Very High
+Liberia,430,LBR,0.487,Low
+Libya,434,LBY,0.746,High
+Lithuania,440,LTU,0.879,Very High
+Luxembourg,442,LUX,0.927,Very High
+Madagascar,450,MDG,0.487,Low
+Malawi,454,MWI,0.508,Low
+Malaysia,458,MYS,0.807,Very High
+Maldives,462,MDV,0.762,High
+Mali,466,MLI,0.41,Low
+Malta,470,MLT,0.915,Very High
+"France, Martinique",474,MTQ,,
+Mauritania,478,MRT,0.54,Low
+Mauritius,480,MUS,0.796,High
+Mexico,484,MEX,0.781,High
+Mongolia,496,MNG,0.741,High
+Republic of Moldova,498,MDA,0.763,High
+Montenegro,499,MNE,0.844,Very High
+Morocco,504,MAR,0.698,Medium
+Mozambique,508,MOZ,0.461,Low
+Oman,512,OMN,0.819,Very High
+Namibia,516,NAM,0.61,Medium
+Nepal,524,NPL,0.601,Medium
+The Netherlands,528,NLD,0.946,Very High
+Curaçao,531,CUW,,
+New Caledonia,540,NCL,,
+Vanuatu,548,VUT,0.614,Medium
+New Zealand,554,NZL,0.939,Very High
+Nicaragua,558,NIC,0.669,Medium
+Niger,562,NER,0.394,Low
+Nigeria,566,NGA,0.548,Low
+Norway,578,NOR,0.966,Very High
+Pakistan,586,PAK,0.54,Low
+Panama,591,PAN,0.82,Very High
+Papua New Guinea,598,PNG,0.568,Medium
+Paraguay,600,PRY,0.731,High
+Peru,604,PER,0.762,High
+Philippines,608,PHL,0.71,High
+Poland,616,POL,0.881,Very High
+Portugal,620,PRT,0.874,Very High
+Guinea-Bissau,624,GNB,0.483,Low
+Timor-Leste,626,TLS,0.566,Medium
+Puerto Rico,630,PRI,,
+Qatar,634,QAT,0.875,Very High
+"France, La Réunion",638,REU,,
+Romania,642,ROU,0.827,Very High
+Russian Federation,643,RUS,0.821,Very High
+Rwanda,646,RWA,0.548,Low
+Saint Lucia,662,LCA,0.725,High
+Sao Tome and Principe,678,STP,0.613,Medium
+Saudi Arabia,682,SAU,0.875,Very High
+Senegal,686,SEN,0.517,Low
+Serbia,688,SRB,0.805,Very High
+Sierra Leone,694,SLE,0.458,Low
+Singapore,702,SGP,0.949,Very High
+Slovakia,703,SVK,0.855,Very High
+Viet Nam,704,VNM,0.726,High
+Slovenia,705,SVN,0.926,Very High
+Somalia,706,SOM,0.38,Low
+South Africa,710,ZAF,0.717,High
+Zimbabwe,716,ZWE,0.55,Medium
+Spain,724,ESP,0.911,Very High
+South Sudan,728,SSD,0.381,Low
+Sudan,729,SDN,0.516,Low
+Suriname,740,SUR,0.69,Medium
+Eswatini,748,SWZ,0.61,Medium
+Sweden,752,SWE,0.952,Very High
+Switzerland,756,CHE,0.967,Very High
+Syrian Arab Republic,760,SYR,0.557,Medium
+Tajikistan,762,TJK,0.679,Medium
+Thailand,764,THA,0.803,Very High
+Togo,768,TGO,0.547,Low
+Trinidad and Tobago,780,TTO,0.814,Very High
+United Arab Emirates,784,ARE,0.937,Very High
+Tunisia,788,TUN,0.732,High
+Türkiye,792,TUR,0.855,Very High
+Turkmenistan,795,TKM,0.744,High
+Uganda,800,UGA,0.55,Medium
+Ukraine,804,UKR,0.734,High
+North Macedonia,807,MKD,0.765,High
+Egypt,818,EGY,0.728,High
+United Kingdom,826,GBR,0.94,Very High
+"Tanzania, United Republic of",834,TZA,0.532,Low
+United States of America,840,USA,0.927,Very High
+Burkina Faso,854,BFA,0.438,Low
+Uruguay,858,URY,0.83,Very High
+Uzbekistan,860,UZB,0.727,High
+Venezuela,862,VEN,0.699,Medium
+Samoa,882,WSM,0.702,High
+Yemen,887,YEM,0.424,Low
+Zambia,894,ZMB,0.569,Medium
